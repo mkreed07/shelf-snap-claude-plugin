@@ -1,8 +1,8 @@
 {
   "name": "shelf-snap",
   "displayName": "Shelf-Snap",
-  "version": "1.2.0",
-  "description": "For Whatnot sellers who use Shelf-Snap: send Shelf-Snap batches to Whatnot, sync shipping profiles, and import Whatnot sales and show stats into Shelf-Snap, all by asking Claude. Needs Shelf-Snap Pro and Whatnot's own connector.",
+  "version": "1.3.0",
+  "description": "For Whatnot sellers who use Shelf-Snap: send Shelf-Snap batches to Whatnot, sync shipping profiles, and import Whatnot sales and show stats into Shelf-Snap, all by asking Claude. Needs Shelf-Snap Pro and a Whatnot seller account.",
   "author": {
     "name": "Shelf-Snap",
     "url": "https://shelf-snap.com"

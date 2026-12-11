@@ -19,12 +19,11 @@ If it's connected, call `get_account`. If the plan isn't Pro, explain that the S
 
 ## 2. Is the Whatnot connector connected?
 
-Whatnot's connector is Whatnot's own, so it isn't part of this plugin. If Whatnot's tools (like `get_the_current_user`) aren't available, tell the seller:
+If Whatnot's tools (like `get_the_current_user`) aren't available in this chat, tell the seller:
 
-1. Add Whatnot's connector to Claude by following the setup steps in Shelf-Snap's guide: shelf-snap.com/resources/claude-connector-setup/
-2. Start a new chat and say "check my setup" again.
-
-Don't give the seller a connector address, client ID or other setup values yourself. Send them to the guide.
+1. Go to **Customize → Plugins → Shelf-Snap**, open the **Connectors** tab, and click **Connect** next to Whatnot.
+2. Sign in with their Whatnot seller account and approve access.
+3. Start a new chat and say "check my setup" again.
 
 If it's connected, call `get_the_current_user` to confirm which Whatnot account it is, and tell the seller the shop name so they can check it's the right one.
 
