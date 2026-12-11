@@ -3,13 +3,6 @@
     "shelf-snap": {
       "type": "http",
       "url": "https://api.shelf-snap.com/functions/v1/shelfsnap-mcp"
-    },
-    "whatnot": {
-      "type": "http",
-      "url": "https://mcp.whatnot.com",
-      "oauth": {
-        "clientId": "bb1bf1ca-0452-4737-ad8f-81175f1601b8"
-      }
     }
   }
 }

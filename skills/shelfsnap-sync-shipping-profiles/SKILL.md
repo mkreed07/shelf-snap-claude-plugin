@@ -5,7 +5,7 @@ description: Copy a seller's custom Whatnot shipping profiles into Shelf-Snap, t
 
 # Sync Whatnot shipping profiles into Shelf-Snap
 
-You need BOTH connectors switched on in this chat: **Shelf-Snap** and **Whatnot**. If either is missing, tell the seller to click **+ → Connectors** and switch it on, then stop.
+You need Shelf-Snap's tools and Whatnot's tools in this chat. If Shelf-Snap's tools are missing, tell the seller to click **+ → Connectors** and switch Shelf-Snap on, then stop. If Whatnot's tools are missing, tell the seller this uses Whatnot's own tools, which aren't part of Shelf-Snap, then stop.
 
 ## What sellers should know (tell them when it helps)
 

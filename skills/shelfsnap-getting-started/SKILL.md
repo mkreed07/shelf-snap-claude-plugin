@@ -17,15 +17,11 @@ If Shelf-Snap's tools (like `get_account`) aren't available in this chat, tell t
 
 If it's connected, call `get_account`. If the plan isn't Pro, explain that the Shelf-Snap connector needs Shelf-Snap Pro (upgrade in the Shelf-Snap app, then connect again), and stop.
 
-## 2. Is the Whatnot connector connected?
+## 2. Are Whatnot's tools available?
 
-If Whatnot's tools (like `get_the_current_user`) aren't available in this chat, tell the seller:
+If Whatnot's tools (like `get_the_current_user`) aren't available in this chat, tell the seller that the Whatnot steps use Whatnot's own tools, which aren't part of Shelf-Snap, and go on to step 3.
 
-1. Go to **Customize → Plugins → Shelf-Snap**, open the **Connectors** tab, and click **Connect** next to Whatnot.
-2. Sign in with their Whatnot seller account and approve access.
-3. Start a new chat and say "check my setup" again.
-
-If it's connected, call `get_the_current_user` to confirm which Whatnot account it is, and tell the seller the shop name so they can check it's the right one.
+If they're available, call `get_the_current_user` to confirm which Whatnot account it is, and tell the seller the shop name so they can check it's the right one.
 
 ## 3. Quick test
 
