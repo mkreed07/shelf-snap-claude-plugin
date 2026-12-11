@@ -5,7 +5,7 @@ For Whatnot sellers who keep their inventory in [Shelf-Snap](https://shelf-snap.
 ## What you need
 
 - Shelf-Snap Pro
-- A Whatnot seller account, with Whatnot's own connector added to Claude (address `https://mcp.whatnot.com`; Whatnot's setup steps are at developers.whatnot.com/getting-started/mcp)
+- A Whatnot seller account, with Whatnot's own connector added to Claude (setup steps are in the [Shelf-Snap guide](https://shelf-snap.com/resources/claude-connector-setup/))
 - A paid Claude plan (Pro or Max)
 
 ## Use it

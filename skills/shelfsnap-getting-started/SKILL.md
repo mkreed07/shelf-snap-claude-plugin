@@ -19,15 +19,12 @@ If it's connected, call `get_account`. If the plan isn't Pro, explain that the S
 
 ## 2. Is the Whatnot connector connected?
 
-Whatnot's connector is Whatnot's own, so it isn't part of this plugin. If Whatnot's tools (like `get_the_current_user`) aren't available, walk the seller through adding it, one step at a time:
+Whatnot's connector is Whatnot's own, so it isn't part of this plugin. If Whatnot's tools (like `get_the_current_user`) aren't available, tell the seller:
 
-1. Go to **Customize → Connectors**, click **+ Add**, then **Add custom connector**.
-2. Name it **Whatnot** and paste this address: `https://mcp.whatnot.com`. Click Continue.
-3. Where it asks about the OAuth client, choose **Use your own OAuth client** and paste this client ID: `bb1bf1ca-0452-4737-ad8f-81175f1601b8`. Leave the client secret blank.
-4. Click **Add**, then **Connect**, sign in to Whatnot, and approve.
-5. Start a new chat and say "check my setup" again.
+1. Add Whatnot's connector to Claude by following the setup steps in Shelf-Snap's guide: shelf-snap.com/resources/claude-connector-setup/
+2. Start a new chat and say "check my setup" again.
 
-(These steps come from Whatnot's developer page: developers.whatnot.com/getting-started/mcp.) The free Claude plan allows only one custom connector, so if Claude won't let them add Whatnot, they need a paid Claude plan.
+Don't give the seller a connector address, client ID or other setup values yourself. Send them to the guide.
 
 If it's connected, call `get_the_current_user` to confirm which Whatnot account it is, and tell the seller the shop name so they can check it's the right one.
 
